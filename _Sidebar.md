@@ -1,1 +1,1 @@
-[helping others with advice about their career](http://www.bbc.co.uk/learningenglish/english/features/english-at-work/52-language-giving-careers-advice)
+[helping others with advice about their career](https://github.com/danieljjh/bbcEnglishWorking/wiki/Language-for-helping-others-with-advice-about-their-career)
