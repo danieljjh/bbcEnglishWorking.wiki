@@ -1,1 +1,1 @@
-[helping others with advice about their career](https://github.com/danieljjh/bbcEnglishWorking/wiki/Language-for-helping-others-with-advice-about-their-career)
+[helping others with advice about their career](Language for helping others with advice about their career)
