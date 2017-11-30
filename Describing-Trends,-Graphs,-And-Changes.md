@@ -101,7 +101,7 @@ Here are some expressions you can use to express reason, consequence, and result
 * In Q1 / Q2 / Q3 / Q4 (In the first quarter / second quarter / third quarter / fourth quarter)
 * From January to March
 
-### Examples
+## Examples
 Apple's sales increased significantly due to the launch of the iPhone 4.
 [verb + adverb construction]
 
@@ -112,5 +112,29 @@ Our turnover remained stable in January and February. However, in March and Apri
 
 In March and April, there was a sudden drop in our turnover as a result of the financial crisis.
 [adjective + noun (word) construction]
+
+It is clear that ____represents the largest portion of _____, whereas _____ is undoubtedly the smallest.
+
+Sales of _____ stood at __% in 1925, which is the majority of_____.
+
+(If the percentage is around 60%) – Nearly a third…
+
+(If the percentage is around 52%) – Over a half of all respondents…
+
+Here are a few examples of good wording for the smallest section of your Pie Chart:
+
+A small fraction…
+
+Exactly 30% of students…
+
+(If the percentage is around 25%)  Roughly a quarter of respondents
+
+…whereas sales for _____ were just 10%.
+
+In 1955 approximately three quarters were ____, whereas in 1960 this had fallen to just under a fifth.
+
+## 练习材料
+
+[练习材料](https://www.ilc.cuhk.edu.hk/files/ChartsGraphs_Gilhooly.pdf)
 
 [Source](http://experience-english.blogspot.com/2012/05/best-practices-describing-trends-graphs.html)
