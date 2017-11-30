@@ -13,11 +13,11 @@ You can also view it this way: Verb + Speed or Size + Result/Reason/Consequence
 
 In 2011, Samsung's profits increased considerably thanks to its successful Galaxy S series.
 
-## Part 1
+## Part 1 描述趋势
 
 Here are some verbs you can use to describe change and movement.
 
-### Upward  Movement
+### Upward  Movement 上升趋势
 
 * To climb
 * To rise
@@ -28,7 +28,7 @@ Here are some verbs you can use to describe change and movement.
 * To increase
 * To reach a peak
 
-### Downward Movement
+### Downward Movement 下降趋势
 
 * To fall
 * To decline
@@ -41,17 +41,17 @@ Here are some verbs you can use to describe change and movement.
 * To slip back
 * To do down
 
-### Horizontal Movement
+### Horizontal Movement 水平
 
 * To even out
 * To remain stable
 * To stabilize
 
-## Part 2
+## Part 2  描述趋势变化的速度和幅度
 
 Here are some adjectives and adverbs you can use to describe the speed and size of change.
 
-### Speed of Change
+### Speed of Change  变化的速度
 
 * Rapid - Rapidly
 * Slow - Slowly
@@ -61,7 +61,7 @@ Here are some adjectives and adverbs you can use to describe the speed and size 
 * Gradual - Gradually
 * Fast - Quickly
 
-### Size of Change
+### Size of Change 变化的幅度
 
 * Noticeable - Noticeably
 * Substantial - Substantially
@@ -71,7 +71,7 @@ Here are some adjectives and adverbs you can use to describe the speed and size 
 * Dramatic - Dramatically
 * Negligible - Negligibly
 
-## Part 3
+## Part 3  解释原因，后果，结果
 
 Here are some expressions you can use to express reason, consequence, and result:
 * As a result of
@@ -87,7 +87,7 @@ Here are some expressions you can use to express reason, consequence, and result
 * So
 * Thanks to
 
-## Time Expressions You Can Use
+## Time Expressions You Can Use  时间
 * In January / In 2011
 * In Q1 / Q2 / Q3 / Q4 (In the first quarter / second quarter / third quarter / fourth quarter)
 * From January to March
