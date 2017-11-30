@@ -113,13 +113,13 @@ Examples of informal letter closings:
 * I look forward to hearing from you.
 * I look forward to meeting you.
 
-## Complaining / expressing dissatisfaction
+### Complaining / expressing dissatisfaction
 * I'm writing to express my dissatisfaction with...
 * I'm writing to express my annoyance with...
 * I am not happy about...
 * ...was very disappointing.
 
-## Conveying regards
+### Conveying regards
 * Please give my best regards to your family.
 * Please pass on my best wishes to your wife and children.
 * Please give my regards to your parents.
