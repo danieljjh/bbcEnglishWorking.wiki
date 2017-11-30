@@ -13,6 +13,8 @@ You can also view it this way: Verb + Speed or Size + Result/Reason/Consequence
 
 In 2011, Samsung's profits increased considerably thanks to its successful Galaxy S series.
 
+![](http://www.vocabulary.cl/ielts/charts/ielts-academic-writing-task-1-describing-trends.gif)
+
 ## Part 1 描述趋势
 
 Here are some verbs you can use to describe change and movement.
@@ -46,6 +48,13 @@ Here are some verbs you can use to describe change and movement.
 * To even out
 * To remain stable
 * To stabilize
+maintain (past: maintained)
+* remain (past: remained)
+* stay (past: stayed)
+* constant
+* stable
+* steady
+* unchanged
 
 ## Part 2  描述趋势变化的速度和幅度
 
