@@ -1,4 +1,3 @@
-# Vocabulary to write letters
 ## Letter structure
 
 ### How to start and end the letter?
