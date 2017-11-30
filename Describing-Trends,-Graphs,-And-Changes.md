@@ -134,7 +134,6 @@ Exactly 30% of students…
 In 1955 approximately three quarters were ____, whereas in 1960 this had fallen to just under a fifth.
 
 ![](https://learnenglishteens.britishcouncil.org/sites/teens/files/writing_about_a_pie_chart_2.jpg)
-![](https://learnenglishteens.britishcouncil.org/sites/teens/files/writing_about_a_pie_chart_2.jpg)
 
 ## 练习材料
 
